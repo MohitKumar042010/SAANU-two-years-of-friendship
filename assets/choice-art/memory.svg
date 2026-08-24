@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#171022"/><stop offset="1" stop-color="#281631"/></linearGradient></defs>
+<rect width="240" height="220" rx="22" fill="url(#g)"/><circle cx="120" cy="110" r="92" fill="#ffffff08"/><rect x="61" y="45" width="118" height="138" rx="8" fill="#fff0f7" transform="rotate(5 120 114)"/><circle cx="105" cy="93" r="22" fill="#ffb6d8"/><path d="M82 151q39-50 76 0" fill="#a99bff"/><path d="M54 55l20 20M174 158l20 20" stroke="#ffb6d8" stroke-width="8" stroke-linecap="round"/>
+<text x="120" y="202" text-anchor="middle" fill="#d7c9db" font-family="sans-serif" font-size="11">Memory</text>
+</svg>

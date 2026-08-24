@@ -1,0 +1,1 @@
+Add your own photos here using the filenames listed in README.txt. JPG or PNG are fine; if you use PNG, edit the corresponding filename in index.html/script.js.

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#171022"/><stop offset="1" stop-color="#281631"/></linearGradient></defs>
+<rect width="240" height="220" rx="22" fill="url(#g)"/><circle cx="120" cy="110" r="92" fill="#ffffff08"/><rect x="45" y="62" width="115" height="76" rx="20" fill="#ffb6d8"/><path d="M76 138l-15 25 36-25" fill="#ffb6d8"/><rect x="91" y="101" width="104" height="65" rx="20" fill="#a99bff"/><path d="M167 164l15 23-35-22" fill="#a99bff"/><circle cx="82" cy="100" r="6" fill="#090711"/><circle cx="105" cy="100" r="6" fill="#090711"/><circle cx="128" cy="100" r="6" fill="#090711"/>
+<text x="120" y="202" text-anchor="middle" fill="#d7c9db" font-family="sans-serif" font-size="11">Long talk</text>
+</svg>

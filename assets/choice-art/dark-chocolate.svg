@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#171022"/><stop offset="1" stop-color="#281631"/></linearGradient></defs>
+<rect width="240" height="220" rx="22" fill="url(#g)"/><circle cx="120" cy="110" r="92" fill="#ffffff08"/><rect x="50" y="48" width="140" height="130" rx="12" fill="#513047"/><path d="M75 73h38v32H75zM127 73h38v32h-38zM75 117h38v32H75zM127 117h38v32h-38z" fill="#7b4c68"/><circle cx="120" cy="42" r="17" fill="#ffb6d8"/>
+<text x="120" y="202" text-anchor="middle" fill="#d7c9db" font-family="sans-serif" font-size="11">Dark chocolate</text>
+</svg>
